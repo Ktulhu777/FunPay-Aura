@@ -1,0 +1,26 @@
+# Зависимости и результаты локальных проверок
+node_modules/
+.vite/
+coverage/
+*.tsbuildinfo
+*.log
+
+# Файлы разработчика и ключи упаковки
+.env
+.env.*
+!.env.example
+.npmrc
+*.pem
+*.key
+*.p12
+*.pfx
+*.crx
+*.zip
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+*.swp
+*~
+
+# dist/ и docs/ входят в ZIP, который пользователи скачивают с GitHub.

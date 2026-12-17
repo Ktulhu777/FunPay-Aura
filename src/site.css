@@ -1,0 +1,377 @@
+html[data-aura] {
+  background: var(--aura-bg) !important;
+  color-scheme: var(--aura-scheme);
+}
+html[data-aura] body {
+  background: transparent !important;
+  color: var(--aura-text) !important;
+  font-size: calc(14px * var(--aura-scale)) !important;
+}
+html[data-aura]
+  :is(
+    #header,
+    .navbar-default,
+    .wrapper,
+    .wrapper-content,
+    .content-with-cd-wide,
+    .panel-heading,
+    .modal-header,
+    .modal-body,
+    .modal-footer,
+    .chat-form-input,
+    .tc-item,
+    .tc-header,
+    .table td,
+    .table th,
+    .profile-container,
+    .profile-cover-container,
+    .chat-header,
+    .chat-form,
+    .chat-message-list,
+    .chat-msg-text,
+    .review-item,
+    .page-header,
+    hr,
+    .dropdown-menu li > a,
+    .navbar-nav > li > a,
+    .nav > li > a,
+    .form-control,
+    .form-control-box,
+    .list-group-item,
+    .pagination > li > a
+  ) {
+  border-color: var(--aura-border) !important;
+  color: var(--aura-text) !important;
+}
+html[data-aura]
+  :is(
+    .navbar-default,
+    #header,
+    .wrapper-footer,
+    .content-with-cd-wide,
+    .panel-heading,
+    .tc-item,
+    .tc-header,
+    .table td,
+    .table th,
+    .chat-form-input,
+    .profile-container,
+    .cd .spacer
+  ) {
+  background-color: transparent !important;
+}
+html[data-aura]
+  :is(
+    .panel,
+    .promo-game-list,
+    .offer,
+    .tc,
+    .table,
+    .chat,
+    .chat-contacts,
+    .chat-detail,
+    .modal-content,
+    .dropdown-menu,
+    .list-group-item,
+    .banner-cookie-consent,
+    .popover,
+    .thumbnail,
+    .review-item-answer,
+    .chat-promo,
+    .fixed-btn,
+    .block-info,
+    .profile-data-container,
+    .showcase-filters,
+    .nav-abc
+  ) {
+  background-color: var(--aura-side) !important;
+  color: var(--aura-text) !important;
+  border: var(--aura-width) solid var(--aura-border) !important;
+  border-radius: var(--aura-radius) !important;
+  box-shadow: var(--aura-shadow) !important;
+}
+html[data-aura] #header,
+html[data-aura] .wrapper-footer {
+  background-color: var(--aura-menu) !important;
+}
+html[data-aura] :is(.offer, .promo-game-list, .thumbnail) {
+  background-color: var(--aura-card) !important;
+}
+html[data-aura] :is(.tc, .table) {
+  background-color: var(--aura-table) !important;
+}
+html[data-aura] :is(.chat, .chat-contacts, .chat-detail) {
+  background-color: var(--aura-chat) !important;
+}
+html[data-aura] :is(#header, .modal-content, .dropdown-menu, .chat) {
+  backdrop-filter: var(--aura-glass);
+}
+html[data-aura]
+  :is(.dropdown-menu, .popover, .fixed-btn, .banner-cookie-consent) {
+  background-color: var(--aura-popup) !important;
+}
+@media (max-width: 767px) {
+  html[data-aura] .navbar-default .navbar-collapse {
+    background: var(--aura-panel) !important;
+  }
+}
+html[data-aura]
+  :is(
+    .form-control,
+    .form-control-box,
+    .chat-message-list-date .inside,
+    .pagination > li > a,
+    select option,
+    .nav-tabs > li.active > a,
+    .withdraw-box .slave
+  ) {
+  background-color: var(--aura-panel) !important;
+  color: var(--aura-text) !important;
+  border-color: var(--aura-border) !important;
+  border-radius: var(--aura-radius) !important;
+}
+html[data-aura]
+  :is(
+    a:not(.btn, .label, .badge, .social-statistic),
+    .btn-link,
+    .game-title,
+    .chat-msg-author-link,
+    .tc-sortable,
+    .contact-item,
+    .media-user-name,
+    .back-link
+  ) {
+  color: var(--aura-link) !important;
+}
+html[data-aura]
+  :is(
+    h1,
+    h2,
+    h3,
+    h4,
+    h5,
+    h6,
+    .h1,
+    .h2,
+    .h3,
+    .lead,
+    .control-label,
+    .text-main,
+    .promo-game-list-title,
+    .tc-price,
+    .tc-desc-text,
+    .panel-title,
+    .modal-title,
+    .param-item,
+    .rating-value,
+    .close,
+    .counter-value,
+    .payment-title,
+    .payment-value,
+    .profile-header,
+    .offer-list-title
+  ) {
+  color: var(--aura-text) !important;
+}
+html[data-aura]
+  :is(
+    .text-muted,
+    .text-light,
+    .help-block,
+    .review-item-detail,
+    .review-item-date,
+    .contact-item-time,
+    .contact-item-message,
+    .chat-msg-date,
+    .media-user-info,
+    .media-user-reviews,
+    .counter-param,
+    .seller-promo-note
+  ),
+html[data-aura] .form-control::placeholder {
+  color: var(--aura-muted) !important;
+}
+html[data-aura]
+  :is(
+    .btn,
+    .tc-item,
+    .contact-item,
+    .nav > li > a,
+    .dropdown-menu li > a,
+    .form-control
+  ) {
+  transition:
+    background-color var(--aura-time),
+    border-color var(--aura-time),
+    color var(--aura-time) !important;
+}
+html[data-aura] :is(.btn, .form-control) {
+  font-size: calc(14px * var(--aura-scale)) !important;
+  border-radius: var(--aura-radius) !important;
+}
+html[data-aura] :is(.btn-default, .btn-gray, .btn-dark) {
+  background-color: var(--aura-neutral) !important;
+  color: var(--aura-link) !important;
+  border: var(--aura-width) solid var(--aura-border) !important;
+}
+html[data-aura] :is(.btn-primary, .btn-info) {
+  background-color: var(--aura-buttons) !important;
+  border: var(--aura-width) solid var(--aura-button) !important;
+  color: var(--aura-buttonText) !important;
+}
+html[data-aura]
+  :is(
+    .tc.table-hover .tc-item:hover,
+    .table-hover tbody tr:hover,
+    .contact-item:hover,
+    .nav > li > a:hover,
+    .dropdown-menu li > a:hover,
+    .btn:not(.btn-danger, .btn-success, .btn-warning):hover
+  ) {
+  background-color: var(--aura-hover) !important;
+  color: var(--aura-text) !important;
+}
+html[data-aura]
+  :is(
+    .nav > li.active > a,
+    .dropdown-menu li.active > a,
+    .contact-item.active,
+    .btn.active,
+    .pagination > .active > a
+  ) {
+  background-color: var(--aura-active) !important;
+  color: var(--aura-on) !important;
+}
+html[data-aura]
+  :is(.contact-item.active, .contact-item.unread)
+  :is(.contact-item-message, .contact-item-time, .media-user-name) {
+  color: inherit !important;
+}
+html[data-aura] .contact-item.unread {
+  background: var(--aura-warning) !important;
+  color: var(--aura-unread) !important;
+}
+html[data-aura]
+  :is(
+    .alert,
+    .modal-content,
+    .payment-card,
+    .payment-hold-box,
+    .balance-claim-box,
+    .withdraw-box,
+    .balances-list,
+    .finance-controls,
+    .tc-finance,
+    .offer-calc-box,
+    .order-secrets-box,
+    .order-log-table,
+    .orders-table,
+    .js-order-prices
+  ) {
+  background-color: var(--aura-panel) !important;
+  color: var(--aura-text) !important;
+}
+html[data-aura]
+  :is(
+    .modal-content,
+    .payment-card,
+    .withdraw-box,
+    .offer-calc-box,
+    .finance-controls,
+    .alert
+  )
+  .btn-primary {
+  background-color: var(--aura-button) !important;
+  color: var(--aura-safe) !important;
+}
+html[data-aura] :is(.text-success, .alert-success, .alert-success .alert-link) {
+  color: var(--aura-success) !important;
+  border-color: var(--aura-success) !important;
+}
+html[data-aura]
+  :is(
+    .text-danger,
+    .alert-danger,
+    .has-error .help-block,
+    .alert-danger .alert-link
+  ) {
+  color: var(--aura-error) !important;
+  border-color: var(--aura-error) !important;
+}
+html[data-aura] :is(.text-warning, .alert-warning, .alert-warning .alert-link) {
+  color: var(--aura-warning) !important;
+  border-color: var(--aura-warning) !important;
+}
+html[data-aura] .form-control:focus {
+  border-color: var(--aura-active) !important;
+}
+html[data-aura="still"]
+  :is(
+    .fade,
+    .collapsing,
+    .btn,
+    .nav > li > a,
+    .dropdown-menu,
+    .modal-dialog,
+    .tc-item,
+    .contact-item,
+    .form-control
+  ) {
+  transition: none !important;
+  animation: none !important;
+}
+html[data-aura] .bg-light-color {
+  background: transparent !important;
+}
+html[data-aura] .counter-list .counter-item {
+  background: var(--aura-panel) !important;
+}
+html[data-aura] .counter-list .counter-item.active {
+  background: var(--aura-active) !important;
+}
+html[data-aura]
+  .counter-list
+  .counter-item.active
+  :is(.counter-param, .counter-value) {
+  color: var(--aura-on) !important;
+}
+html[data-aura]
+  :is(.social-statistic, .promo-cd a, .corner-cd-container .back-link a) {
+  color: white !important;
+}
+html[data-aura] .profile-header {
+  background: var(--aura-side) !important;
+  border-radius: var(--aura-radius);
+}
+html[data-aura]
+  :is(
+    .tc-desc-text,
+    .tc-amount,
+    .tc-price,
+    .chat-msg-text,
+    .contact-item-message,
+    .review-item-text,
+    .promo-game-item a,
+    .navbar-nav > li > a,
+    .dropdown-menu > li > a
+  ) {
+  font-size: calc(14px * var(--aura-scale)) !important;
+}
+html[data-aura] .alert-info {
+  border-color: var(--aura-link) !important;
+}
+html[data-aura]
+  :is(
+    .chat-form-btn,
+    .panel-footer,
+    .input-group-addon,
+    .list-group-item,
+    .popover-title
+  ) {
+  background-color: var(--aura-panel) !important;
+  border-color: var(--aura-border) !important;
+  color: var(--aura-text) !important;
+}
+html[data-aura] :is(.panel, .alert, .modal-content) .btn-danger {
+  color: white !important;
+}
